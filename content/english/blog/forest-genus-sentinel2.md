@@ -50,6 +50,8 @@ To conclude, a small CNN on free Sentinel-2 data classifies these four genera a 
 
 ## References
 
+Code, results and the full write-ups of both rounds: [github.com/giava90/sat-image2genus](https://github.com/giava90/sat-image2genus)
+
 Ahlswede, S., Schulz, C., Gava, C., Helber, P., Bischke, B., Förster, M., Arias, F., Hees, J., Demir, B., and Kleinschmit, B. (2023). TreeSatAI Benchmark Archive: a multi-sensor, multi-label dataset for tree species classification in remote sensing. *Earth System Science Data*, 15, 681–695. [doi:10.5194/essd-15-681-2023](https://doi.org/10.5194/essd-15-681-2023)
 
 Schulz, C., Ahlswede, S., Gava, C., Helber, P., Bischke, B., Arias, F., Förster, M., Hees, J., Demir, B., and Kleinschmit, B. (2022). TreeSatAI Benchmark Archive for Deep Learning in Forest Applications, version 1.0.1 (data set, CC BY 4.0). Zenodo. [doi:10.5281/zenodo.6780578](https://doi.org/10.5281/zenodo.6780578)
