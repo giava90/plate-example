@@ -54,6 +54,7 @@ noJSConfigInAssets = false
 useResourceCacheWhen = 'fallback'
 [build.buildStats]
 enable = true
+disableIDs = true
 [[build.cachebusters]]
 source = 'assets/watching/hugo_stats\.json'
 target = 'style\.css'

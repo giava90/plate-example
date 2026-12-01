@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="Stacked bars showing what each configuration spends money on, 364 claims, 30 per request. Opus 5 default: cache write 18, cache reads 18, claims 8, thinking 54, verdicts 1 percent; Opus 5 low: cache write 37, cache reads 36, claims 17, thinking 8, verdicts 2 percent; Sonnet 5 default: cache write 19, cache reads 18, claims 9, thinking 53, verdicts 1 percent; Sonnet 5 low: cache write 35, cache reads 34, claims 16, thinking 13, verdicts 2 percent; Haiku 4.5: cache write 59, cache reads 26, claims 13, thinking 0, verdicts 2 percent. At default effort thinking is more than half of the bill.">
+  <title>Where the money goes, 30 claims per request</title>
+  <style>
+    .surface { fill: #fcfcfb; }
+    .ink { fill: #0b0b0b; } .ink2 { fill: #52514e; } .on { fill: #ffffff; }
+    .rule { stroke: #d8d7d3; } .axis { stroke: #9a9994; }
+    .gap { stroke: #fcfcfb; }
+    .c1 { fill: #2a78d6; } .c1b { fill: #9cc3f0; } .c2 { fill: #eb6834; } .c3 { fill: #1baf7a; } .c4 { fill: #eda100; }
+    text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #1a1a19; }
+      .ink { fill: #ffffff; } .ink2 { fill: #c3c2b7; }
+      .rule { stroke: #3a3a37; } .axis { stroke: #6f6e69; }
+      .gap { stroke: #1a1a19; }
+      .c1 { fill: #3987e5; } .c1b { fill: #2c5f9e; } .c2 { fill: #d95926; } .c3 { fill: #199e70; } .c4 { fill: #c98500; }
+    }
+  </style>
+
+  <rect class="surface" x="0" y="0" width="720" height="360"/>
+  <text class="ink" x="24" y="28" font-size="14.5" font-weight="700">What each configuration pays for, 30 claims per request</text>
+  <text class="ink2" x="24" y="46" font-size="11.5">Share of cost. Measured over 364 claims in 13 requests.</text>
+
+  <!-- legend -->
+  <rect class="c1" x="24" y="60" width="10" height="10" rx="1.5"/>
+  <text class="ink2" x="39" y="69" font-size="10.5">bibliography: cache write</text>
+  <rect class="c1b" x="205" y="60" width="10" height="10" rx="1.5"/>
+  <text class="ink2" x="220" y="69" font-size="10.5">bibliography: cache reads</text>
+  <rect class="c2" x="386" y="60" width="10" height="10" rx="1.5"/>
+  <text class="ink2" x="401" y="69" font-size="10.5">the claims</text>
+  <rect class="c3" x="483" y="60" width="10" height="10" rx="1.5"/>
+  <text class="ink2" x="498" y="69" font-size="10.5">thinking</text>
+  <rect class="c4" x="568" y="60" width="10" height="10" rx="1.5"/>
+  <text class="ink2" x="583" y="69" font-size="10.5">the verdicts</text>
+
+  <!-- gridlines at 25/50/75/100% -->
+  <line class="rule" x1="290" y1="88" x2="290" y2="300" stroke-width="1"/>
+  <line class="rule" x1="420" y1="88" x2="420" y2="300" stroke-width="1"/>
+  <line class="rule" x1="550" y1="88" x2="550" y2="300" stroke-width="1"/>
+  <line class="axis" x1="160" y1="88" x2="160" y2="300" stroke-width="1.5"/>
+  <line class="rule" x1="680" y1="88" x2="680" y2="300" stroke-width="1"/>
+
+  <!-- opus-default: 18.4 / 17.7 / 8.4 / 54.5 / 1.0 -->
+  <text class="ink" x="152" y="110" font-size="11.5" font-weight="700" text-anchor="end">Opus 5 default</text>
+  <text class="ink2" x="152" y="124" font-size="10" text-anchor="end">$0.0141 / correct</text>
+  <rect class="c1" x="160" y="96" width="96" height="26" rx="2"/>
+  <rect class="c1b" x="256" y="96" width="92" height="26"/>
+  <rect class="c2" x="348" y="96" width="44" height="26"/>
+  <rect class="c3" x="392" y="96" width="283" height="26"/>
+  <rect class="c4" x="675" y="96" width="5" height="26" rx="2"/>
+  <line class="gap" x1="256" y1="96" x2="256" y2="122" stroke-width="2"/>
+  <line class="gap" x1="348" y1="96" x2="348" y2="122" stroke-width="2"/>
+  <line class="gap" x1="392" y1="96" x2="392" y2="122" stroke-width="2"/>
+  <line class="gap" x1="675" y1="96" x2="675" y2="122" stroke-width="2"/>
+  <text class="on" x="208" y="113" font-size="10.5" font-weight="700" text-anchor="middle">18%</text>
+  <text class="ink" x="302" y="113" font-size="10.5" font-weight="700" text-anchor="middle">18%</text>
+  <text class="on" x="370" y="113" font-size="10.5" font-weight="700" text-anchor="middle">8%</text>
+  <text class="on" x="533" y="113" font-size="10.5" font-weight="700" text-anchor="middle">54%</text>
+  <!-- opus-low: 37.1 / 35.6 / 17.0 / 8.4 / 2.0 -->
+  <text class="ink" x="152" y="152" font-size="11.5" font-weight="700" text-anchor="end">Opus 5 low</text>
+  <text class="ink2" x="152" y="166" font-size="10" text-anchor="end">$0.0076 / correct</text>
+  <rect class="c1" x="160" y="138" width="193" height="26" rx="2"/>
+  <rect class="c1b" x="353" y="138" width="185" height="26"/>
+  <rect class="c2" x="538" y="138" width="88" height="26"/>
+  <rect class="c3" x="626" y="138" width="44" height="26"/>
+  <rect class="c4" x="670" y="138" width="10" height="26" rx="2"/>
+  <line class="gap" x1="353" y1="138" x2="353" y2="164" stroke-width="2"/>
+  <line class="gap" x1="538" y1="138" x2="538" y2="164" stroke-width="2"/>
+  <line class="gap" x1="626" y1="138" x2="626" y2="164" stroke-width="2"/>
+  <line class="gap" x1="670" y1="138" x2="670" y2="164" stroke-width="2"/>
+  <text class="on" x="256" y="155" font-size="10.5" font-weight="700" text-anchor="middle">37%</text>
+  <text class="ink" x="445" y="155" font-size="10.5" font-weight="700" text-anchor="middle">36%</text>
+  <text class="on" x="582" y="155" font-size="10.5" font-weight="700" text-anchor="middle">17%</text>
+  <text class="on" x="648" y="155" font-size="10.5" font-weight="700" text-anchor="middle">8%</text>
+  <!-- sonnet-default: 19.2 / 18.4 / 8.8 / 52.7 / 1.0 -->
+  <text class="ink" x="152" y="194" font-size="11.5" font-weight="700" text-anchor="end">Sonnet 5 default</text>
+  <text class="ink2" x="152" y="208" font-size="10" text-anchor="end">$0.0056 / correct</text>
+  <rect class="c1" x="160" y="180" width="100" height="26" rx="2"/>
+  <rect class="c1b" x="260" y="180" width="96" height="26"/>
+  <rect class="c2" x="355" y="180" width="46" height="26"/>
+  <rect class="c3" x="401" y="180" width="274" height="26"/>
+  <rect class="c4" x="675" y="180" width="5" height="26" rx="2"/>
+  <line class="gap" x1="260" y1="180" x2="260" y2="206" stroke-width="2"/>
+  <line class="gap" x1="355" y1="180" x2="355" y2="206" stroke-width="2"/>
+  <line class="gap" x1="401" y1="180" x2="401" y2="206" stroke-width="2"/>
+  <line class="gap" x1="675" y1="180" x2="675" y2="206" stroke-width="2"/>
+  <text class="on" x="210" y="197" font-size="10.5" font-weight="700" text-anchor="middle">19%</text>
+  <text class="ink" x="307" y="197" font-size="10.5" font-weight="700" text-anchor="middle">18%</text>
+  <text class="on" x="378" y="197" font-size="10.5" font-weight="700" text-anchor="middle">9%</text>
+  <text class="on" x="538" y="197" font-size="10.5" font-weight="700" text-anchor="middle">53%</text>
+  <!-- sonnet-low: 35.2 / 33.8 / 16.2 / 12.9 / 1.9 -->
+  <text class="ink" x="152" y="236" font-size="11.5" font-weight="700" text-anchor="end">Sonnet 5 low</text>
+  <text class="ink2" x="152" y="250" font-size="10" text-anchor="end">$0.0035 / correct</text>
+  <rect class="c1" x="160" y="222" width="183" height="26" rx="2"/>
+  <rect class="c1b" x="343" y="222" width="176" height="26"/>
+  <rect class="c2" x="519" y="222" width="84" height="26"/>
+  <rect class="c3" x="603" y="222" width="67" height="26"/>
+  <rect class="c4" x="670" y="222" width="10" height="26" rx="2"/>
+  <line class="gap" x1="343" y1="222" x2="343" y2="248" stroke-width="2"/>
+  <line class="gap" x1="519" y1="222" x2="519" y2="248" stroke-width="2"/>
+  <line class="gap" x1="603" y1="222" x2="603" y2="248" stroke-width="2"/>
+  <line class="gap" x1="670" y1="222" x2="670" y2="248" stroke-width="2"/>
+  <text class="on" x="252" y="239" font-size="10.5" font-weight="700" text-anchor="middle">35%</text>
+  <text class="ink" x="431" y="239" font-size="10.5" font-weight="700" text-anchor="middle">34%</text>
+  <text class="on" x="561" y="239" font-size="10.5" font-weight="700" text-anchor="middle">16%</text>
+  <text class="on" x="637" y="239" font-size="10.5" font-weight="700" text-anchor="middle">13%</text>
+  <!-- haiku: 58.6 / 25.8 / 13.1 / 0.0 / 2.4 -->
+  <text class="ink" x="152" y="278" font-size="11.5" font-weight="700" text-anchor="end">Haiku 4.5</text>
+  <text class="ink2" x="152" y="292" font-size="10" text-anchor="end">$0.0015 / correct</text>
+  <rect class="c1" x="160" y="264" width="305" height="26" rx="2"/>
+  <rect class="c1b" x="465" y="264" width="134" height="26"/>
+  <rect class="c2" x="599" y="264" width="68" height="26"/>
+  <rect class="c4" x="667" y="264" width="13" height="26" rx="2"/>
+  <line class="gap" x1="465" y1="264" x2="465" y2="290" stroke-width="2"/>
+  <line class="gap" x1="599" y1="264" x2="599" y2="290" stroke-width="2"/>
+  <line class="gap" x1="667" y1="264" x2="667" y2="290" stroke-width="2"/>
+  <text class="on" x="312" y="281" font-size="10.5" font-weight="700" text-anchor="middle">59%</text>
+  <text class="ink" x="532" y="281" font-size="10.5" font-weight="700" text-anchor="middle">26%</text>
+  <text class="on" x="633" y="281" font-size="10.5" font-weight="700" text-anchor="middle">13%</text>
+
+  <text class="ink2" x="160" y="316" font-size="10.5">0%</text>
+  <text class="ink2" x="290" y="316" font-size="10.5" text-anchor="middle">25%</text>
+  <text class="ink2" x="420" y="316" font-size="10.5" text-anchor="middle">50%</text>
+  <text class="ink2" x="550" y="316" font-size="10.5" text-anchor="middle">75%</text>
+  <text class="ink2" x="680" y="316" font-size="10.5" text-anchor="end">100%</text>
+
+  <text class="ink2" x="24" y="344" font-size="10.5">At default effort, thinking is more than half of the bill. At low effort, the bibliography is still about 70%.</text>
+</svg>
